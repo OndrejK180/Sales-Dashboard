@@ -66,7 +66,7 @@ Sales-Dashboard/
 
 ## 📄 Data Source
 
-*(Fill in: e.g., "Sample Superstore dataset" or your actual data source, and note any licensing/usage restrictions.)*
+Dataset used in this project was from Kaggle.com (https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
 
 ## 📌 Notes
 
